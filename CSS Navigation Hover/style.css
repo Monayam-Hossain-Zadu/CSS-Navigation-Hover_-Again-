@@ -1,0 +1,54 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #212121;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    position: relative;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+nav ul .nav-item {
+    padding: 10px;
+}
+
+nav ul .nav-link {
+    font-size: 25px;
+    font-weight: 500;
+    color: #fff;
+    padding: 0 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+nav ul .nav-item.active .nav-link {
+    color: #000;
+}
+
+nav .slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    border-radius: 7px;
+    z-index: -1;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
